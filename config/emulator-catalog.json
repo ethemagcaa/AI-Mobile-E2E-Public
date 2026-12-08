@@ -1,0 +1,581 @@
+{
+  "version": "1.1",
+  "metadata": {
+    "title": "AI-Mobile-E2E Universal Emulator Catalog",
+    "description": "Taşınabilir, çok markalı Android Sanal Cihaz (AVD) donanım profilleri ve gerçekçi Studio çerçeve manifesti",
+    "totalProfiles": 15
+  },
+  "categories": [
+    {
+      "id": "samsung",
+      "name": "Samsung Galaxy",
+      "brand": "Samsung",
+      "badge": "One UI Donanım Profilleri",
+      "description": "Amiral gemisi, A-serisi ve katlanabilir Z-serisi ekran ve donanım profilleri"
+    },
+    {
+      "id": "google",
+      "name": "Google Pixel",
+      "brand": "Google",
+      "badge": "Resmi AVD Tanımları",
+      "description": "Resmi Android SDK AVD presetleri, saf Android deneyimi ve referans donanım"
+    },
+    {
+      "id": "xiaomi",
+      "name": "Xiaomi / Redmi / POCO",
+      "brand": "Xiaomi",
+      "badge": "HyperOS Donanım Profilleri",
+      "description": "Yüksek PPI 1.5K ekranlar, dinamik yenileme oranları ve orta/üst segment profilleri"
+    },
+    {
+      "id": "other",
+      "name": "Diğer OEM & Tablet",
+      "brand": "Other",
+      "badge": "Tablet ve OEM Donanım Profilleri",
+      "description": "EMUI, ColorOS ekran oranları ve 10.1 inç geniş tablet form faktörleri"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "samsung-galaxy-s24-ultra",
+      "category": "samsung",
+      "brand": "Samsung",
+      "modelName": "Galaxy S24 Ultra",
+      "marketingName": "Samsung Galaxy S24 Ultra 5G",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-samsung-ultra",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "squared_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1440, "height": 3120 },
+      "densityDpi": 505,
+      "screenInches": 6.8,
+      "aspectRatio": "19.5:9",
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "Galaxy S24 Ultra",
+      "defaultAvdName": "s24_ultra_API_30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1440,
+          "height": 3120,
+          "densityDpi": 505,
+          "aspectRatio": "19.5:9"
+        }
+      },
+      "description": "Flagship Dynamic AMOLED 2X, keskin köşeli QHD+ ekran ve S-Pen form faktörü donanım yaklaşımı."
+    },
+    {
+      "id": "samsung-galaxy-s23",
+      "category": "samsung",
+      "brand": "Samsung",
+      "modelName": "Galaxy S23",
+      "marketingName": "Samsung Galaxy S23 5G",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-samsung-s23",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1080, "height": 2340 },
+      "densityDpi": 425,
+      "screenInches": 6.1,
+      "aspectRatio": "19.5:9",
+      "recommendedApi": 33,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-33;google_apis;x86_64"],
+      "devicePreset": "pixel_8",
+      "defaultAvdName": "galaxy_s23_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1080,
+          "height": 2340,
+          "densityDpi": 425,
+          "aspectRatio": "19.5:9"
+        }
+      },
+      "description": "Standart kompakt amiral gemisi, kavisli köşeli FHD+ Flat ekran donanım profili yaklaşımı."
+    },
+    {
+      "id": "samsung-galaxy-a54",
+      "category": "samsung",
+      "brand": "Samsung",
+      "modelName": "Galaxy A54",
+      "marketingName": "Samsung Galaxy A54 5G",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-samsung-a-series",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1080, "height": 2340 },
+      "densityDpi": 450,
+      "screenInches": 6.4,
+      "aspectRatio": "19.5:9",
+      "recommendedApi": 33,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-33;google_apis;x86_64"],
+      "devicePreset": "medium_phone",
+      "defaultAvdName": "galaxy_a54_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1080,
+          "height": 2340,
+          "densityDpi": 450,
+          "aspectRatio": "19.5:9"
+        }
+      },
+      "description": "Orta segment pazar lideri, Super AMOLED 120Hz ekran ve A-serisi yumuşak çerçeve donanım profili."
+    },
+    {
+      "id": "samsung-galaxy-z-fold5",
+      "category": "samsung",
+      "brand": "Samsung",
+      "modelName": "Galaxy Z Fold 5",
+      "marketingName": "Samsung Galaxy Z Fold 5 (Katlanabilir)",
+      "profileType": "approximate",
+      "fidelityLevel": "functional_foldable",
+      "visualFrameId": "frame-galaxy-fold",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "foldable_dual",
+      "deviceFormFactor": "foldable",
+      "supportedPostures": ["unfolded", "folded", "half_folded"],
+      "resolution": { "width": 1812, "height": 2176 },
+      "densityDpi": 374,
+      "screenInches": 7.6,
+      "aspectRatio": "21.6:18",
+      "isFoldable": true,
+      "outerResolution": { "width": 904, "height": 2316 },
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "7.6in Foldable",
+      "defaultAvdName": "galaxy_z_fold5_api30",
+      "displayConfigurations": {
+        "unfolded": {
+          "width": 1812,
+          "height": 2176,
+          "densityDpi": 374,
+          "aspectRatio": "21.6:18"
+        },
+        "folded": {
+          "width": 904,
+          "height": 2316,
+          "densityDpi": 420,
+          "aspectRatio": "9:23"
+        },
+        "half_folded": {
+          "width": 1812,
+          "height": 1088,
+          "densityDpi": 374,
+          "aspectRatio": "21.6:9"
+        }
+      },
+      "description": "Çift ekranlı katlanabilir (foldable) tablet-telefon formu, dinamik menteşe (hinge) ve çoklu ekran pozisyon kontrolü."
+    },
+    {
+      "id": "samsung-galaxy-z-flip5",
+      "category": "samsung",
+      "brand": "Samsung",
+      "modelName": "Galaxy Z Flip 5",
+      "marketingName": "Samsung Galaxy Z Flip 5 (Dikey Katlanır)",
+      "profileType": "approximate",
+      "fidelityLevel": "functional_foldable",
+      "visualFrameId": "frame-galaxy-flip",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "flip_vertical",
+      "deviceFormFactor": "flip",
+      "supportedPostures": ["unfolded", "folded", "half_folded"],
+      "resolution": { "width": 1080, "height": 2640 },
+      "densityDpi": 425,
+      "screenInches": 6.7,
+      "aspectRatio": "22:9",
+      "isFoldable": true,
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "6.7in Foldable",
+      "defaultAvdName": "galaxy_z_flip5_api30",
+      "displayConfigurations": {
+        "unfolded": {
+          "width": 1080,
+          "height": 2640,
+          "densityDpi": 425,
+          "aspectRatio": "22:9"
+        },
+        "folded": {
+          "width": 720,
+          "height": 748,
+          "densityDpi": 306,
+          "aspectRatio": "1:1"
+        },
+        "half_folded": {
+          "width": 1080,
+          "height": 1320,
+          "densityDpi": 425,
+          "aspectRatio": "11:9"
+        }
+      },
+      "description": "Ultra dar en-boy oranlı (22:9) dikey katlanır ekran, yatay menteşe katlama ve Flex Mode donanım profili."
+    },
+    {
+      "id": "google-pixel-9-pro",
+      "category": "google",
+      "brand": "Google",
+      "modelName": "Pixel 9 Pro",
+      "marketingName": "Google Pixel 9 Pro (Super Actua)",
+      "profileType": "official",
+      "fidelityLevel": "official",
+      "visualFrameId": "frame-pixel-9-pro",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1280, "height": 2856 },
+      "densityDpi": 495,
+      "screenInches": 6.3,
+      "aspectRatio": "20:9",
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "pixel_8_pro",
+      "defaultAvdName": "pixel_9_pro_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1280,
+          "height": 2856,
+          "densityDpi": 495,
+          "aspectRatio": "20:9"
+        }
+      },
+      "description": "En güncel Google referans cihazı, saf Android deneyimi ve resmi AVD preset eşlemesi."
+    },
+    {
+      "id": "google-pixel-8",
+      "category": "google",
+      "brand": "Google",
+      "modelName": "Pixel 8",
+      "marketingName": "Google Pixel 8 (Official)",
+      "profileType": "official",
+      "fidelityLevel": "official",
+      "visualFrameId": "frame-pixel-8",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1080, "height": 2400 },
+      "densityDpi": 428,
+      "screenInches": 6.2,
+      "aspectRatio": "20:9",
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "pixel_8",
+      "defaultAvdName": "pixel_8_api_30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1080,
+          "height": 2400,
+          "densityDpi": 428,
+          "aspectRatio": "20:9"
+        }
+      },
+      "description": "Resmi Android SDK cihaz tanımı ve kurumsal test standart donanım referansı."
+    },
+    {
+      "id": "google-pixel-7",
+      "category": "google",
+      "brand": "Google",
+      "modelName": "Pixel 7",
+      "marketingName": "Google Pixel 7 (Official)",
+      "profileType": "official",
+      "fidelityLevel": "official",
+      "visualFrameId": "frame-pixel-7",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1080, "height": 2400 },
+      "densityDpi": 416,
+      "screenInches": 6.3,
+      "aspectRatio": "20:9",
+      "recommendedApi": 33,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-33;google_apis;x86_64"],
+      "devicePreset": "pixel_7",
+      "defaultAvdName": "pixel_7_api_30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1080,
+          "height": 2400,
+          "densityDpi": 416,
+          "aspectRatio": "20:9"
+        }
+      },
+      "description": "Geniş uyumluluk testleri için standart Google Pixel 7 resmi AVD profili."
+    },
+    {
+      "id": "google-pixel-fold",
+      "category": "google",
+      "brand": "Google",
+      "modelName": "Pixel Fold",
+      "marketingName": "Google Pixel Fold (Official)",
+      "profileType": "official",
+      "fidelityLevel": "functional_foldable",
+      "visualFrameId": "frame-pixel-fold",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "foldable_dual",
+      "deviceFormFactor": "foldable",
+      "supportedPostures": ["unfolded", "folded", "half_folded"],
+      "resolution": { "width": 1840, "height": 2208 },
+      "densityDpi": 378,
+      "screenInches": 7.6,
+      "aspectRatio": "6:5",
+      "isFoldable": true,
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "pixel_fold",
+      "defaultAvdName": "pixel_fold_api30",
+      "displayConfigurations": {
+        "unfolded": {
+          "width": 1840,
+          "height": 2208,
+          "densityDpi": 378,
+          "aspectRatio": "6:5"
+        },
+        "folded": {
+          "width": 1080,
+          "height": 2092,
+          "densityDpi": 420,
+          "aspectRatio": "17.4:9"
+        },
+        "half_folded": {
+          "width": 1840,
+          "height": 1104,
+          "densityDpi": 378,
+          "aspectRatio": "12:5"
+        }
+      },
+      "description": "Google resmi Pixel Fold donanım tanımı ve katlanabilir uygulama yerleşim denetimleri."
+    },
+    {
+      "id": "xiaomi-14",
+      "category": "xiaomi",
+      "brand": "Xiaomi",
+      "modelName": "Xiaomi 14",
+      "marketingName": "Xiaomi 14 (HyperOS HW Profile)",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-xiaomi-14",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1200, "height": 2670 },
+      "densityDpi": 460,
+      "screenInches": 6.36,
+      "aspectRatio": "20:9",
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "pixel_8",
+      "defaultAvdName": "xiaomi_14_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1200,
+          "height": 2670,
+          "densityDpi": 460,
+          "aspectRatio": "20:9"
+        }
+      },
+      "description": "Yüksek PPI 1.5K ekran ve modern Çin OEM donanım profili yaklaşımlı test ortamı."
+    },
+    {
+      "id": "xiaomi-redmi-note-13-pro",
+      "category": "xiaomi",
+      "brand": "Redmi",
+      "modelName": "Redmi Note 13 Pro",
+      "marketingName": "Redmi Note 13 Pro 5G",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-redmi-note13",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1220, "height": 2712 },
+      "densityDpi": 446,
+      "screenInches": 6.67,
+      "aspectRatio": "20:9",
+      "recommendedApi": 33,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-33;google_apis;x86_64"],
+      "devicePreset": "pixel_7_pro",
+      "defaultAvdName": "redmi_note13_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1220,
+          "height": 2712,
+          "densityDpi": 446,
+          "aspectRatio": "20:9"
+        }
+      },
+      "description": "Geniş kullanıcı tabanına sahip 1.5K AMOLED orta segment donanım simülasyonu."
+    },
+    {
+      "id": "xiaomi-poco-x6-pro",
+      "category": "xiaomi",
+      "brand": "POCO",
+      "modelName": "POCO X6 Pro",
+      "marketingName": "POCO X6 Pro (Gaming Edition HW)",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-poco-x6",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1220, "height": 2712 },
+      "densityDpi": 446,
+      "screenInches": 6.67,
+      "aspectRatio": "20:9",
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "pixel_7_pro",
+      "defaultAvdName": "poco_x6_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1220,
+          "height": 2712,
+          "densityDpi": 446,
+          "aspectRatio": "20:9"
+        }
+      },
+      "description": "Fiyat/performans segmenti yüksek yenileme hızlı panel donanım profili."
+    },
+    {
+      "id": "other-huawei-p60-pro",
+      "category": "other",
+      "brand": "Huawei",
+      "modelName": "P60 Pro Style",
+      "marketingName": "Huawei P60 Pro Donanım Yaklaşımı",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-huawei-p60",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1220, "height": 2700 },
+      "densityDpi": 450,
+      "screenInches": 6.67,
+      "aspectRatio": "19.8:9",
+      "recommendedApi": 31,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-31;google_apis;x86_64"],
+      "devicePreset": "pixel_7",
+      "defaultAvdName": "huawei_p60_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1220,
+          "height": 2700,
+          "densityDpi": 450,
+          "aspectRatio": "19.8:9"
+        }
+      },
+      "description": "EMUI pazarındaki ekran oranları ve notch yerleşimi için standart AOSP emülatörü."
+    },
+    {
+      "id": "other-oppo-reno-11",
+      "category": "other",
+      "brand": "Oppo",
+      "modelName": "Reno 11 Style",
+      "marketingName": "Oppo Reno 11 5G Donanım Yaklaşımı",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-oppo-reno11",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "rounded_phone",
+      "deviceFormFactor": "phone",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1080, "height": 2412 },
+      "densityDpi": 394,
+      "screenInches": 6.7,
+      "aspectRatio": "20.1:9",
+      "recommendedApi": 34,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-34;google_apis;x86_64"],
+      "devicePreset": "pixel_8",
+      "defaultAvdName": "oppo_reno11_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1080,
+          "height": 2412,
+          "densityDpi": 394,
+          "aspectRatio": "20.1:9"
+        }
+      },
+      "description": "ColorOS pazarındaki kavisli ekran ve 20.1:9 en-boy oranı donanım simülasyonu."
+    },
+    {
+      "id": "other-tablet-10-inch",
+      "category": "other",
+      "brand": "Generic",
+      "modelName": "Android Tablet 10.1\"",
+      "marketingName": "10.1\" WUXGA Tablet (Landscape/Portrait)",
+      "profileType": "approximate",
+      "fidelityLevel": "approximate",
+      "visualFrameId": "frame-tablet-10",
+      "frameAssetSource": "procedural_vector",
+      "frameType": "tablet_landscape",
+      "deviceFormFactor": "tablet",
+      "supportedPostures": ["standard"],
+      "resolution": { "width": 1920, "height": 1200 },
+      "densityDpi": 240,
+      "screenInches": 10.1,
+      "aspectRatio": "16:10",
+      "recommendedApi": 33,
+      "recommendedAbi": "x86_64",
+      "recommendedSysImage": "system-images;android-30;google_apis;x86",
+      "systemImageCompatibility": ["system-images;android-30;google_apis;x86", "system-images;android-33;google_apis;x86_64"],
+      "devicePreset": "10.1in WXGA (Tablet)",
+      "defaultAvdName": "tablet_10_api30",
+      "displayConfigurations": {
+        "standard": {
+          "width": 1920,
+          "height": 1200,
+          "densityDpi": 240,
+          "aspectRatio": "16:10"
+        },
+        "portrait": {
+          "width": 1200,
+          "height": 1920,
+          "densityDpi": 240,
+          "aspectRatio": "10:16"
+        }
+      },
+      "description": "Geniş tablet ekranı, yatay ve dikey oryantasyon ve split-screen deep link akış doğrulaması."
+    }
+  ]
+}

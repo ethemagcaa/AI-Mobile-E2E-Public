@@ -1,0 +1,72 @@
+# Dependencies
+node_modules/
+dist/
+dist-ssr/
+build/
+.e2e/
+test_runs/
+
+# Rust / Tauri build artifacts
+src-tauri/target/
+src-tauri/gen/schemas/
+**/EBWebView/
+
+# Environment & Secrets
+*.local
+.env
+.env.*.local
+.env.local
+*.pem
+*.key
+*.token
+
+# Corporate & Sensitive Test Evidence (Screenshots, XML UI dumps, OTP recordings)
+evidence/
+evidence/**
+tests/fixtures/real/
+tests/fixtures/real/**
+tests/output/
+tests/output/**
+tests/generated/
+tests/generated/**
+tests/.generated/
+tests/.generated/**
+temp_test_*/
+*.dump.xml
+*.dump.png
+*.mp4
+*.webm
+*checkpoint*.json
+scratch/
+scratch_dump.xml
+scratch_screen.png
+popup.xml
+plan.compiled.json
+coverage/
+*.msi
+*.exe
+
+# Corporate & Production Workbooks (Ignore all xlsx except sanitized sample_workbooks)
+*.xlsx
+*.xls
+!sample_workbooks/
+!sample_workbooks/*.xlsx
+!sample_workbooks/*.xls
+
+# Optional local sidecar / unrelated workspaces
+garden/
+*.apk
+*.aab
+*.apks
+*.dex
+config/app-library.json
+*.log
+
+# OS & Editor configurations
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*~

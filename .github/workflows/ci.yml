@@ -1,0 +1,56 @@
+name: CI Pipeline
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+permissions:
+  contents: read
+
+jobs:
+  verify-frontend-and-rust:
+    name: Build, Typecheck & Test (Frontend & Rust)
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: 'npm'
+
+      - name: Install Rust Toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Cache Cargo Dependencies
+        uses: Swatinem/rust-cache@v2
+        with:
+          workspaces: 'src-tauri'
+
+      - name: Install Frontend Dependencies
+        run: npm ci
+
+      - name: TypeScript Type Check
+        run: npm run typecheck
+
+      - name: Build Frontend Production Bundle
+        run: npm run build
+
+      - name: Run Element Resolver & Linter Tests
+        run: npm run test:resolver
+
+      - name: Run Frontend & Generic Auth Unit Tests
+        run: npm run test:unit
+
+      - name: Verify Rust Backend (Cargo Check Locked)
+        working-directory: src-tauri
+        run: cargo check --locked --verbose
+
+      - name: Run Rust Unit & Integration Tests (Locked)
+        working-directory: src-tauri
+        run: cargo test --locked

@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <!-- Dimmed Scrim Background -->
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[0,0][1080,2400]">
+    
+    <!-- Background screen underneath -->
+    <node index="0" text="Sipariş Formu" resource-id="com.example.demoshop:id/tv_background" class="android.widget.TextView" package="com.example.demoshop" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[100,100][600,180]" />
+    
+    <!-- Modal Dialog Window / Card -->
+    <node index="1" text="" resource-id="com.sample.app:id/parentPanel" class="androidx.appcompat.app.AlertDialog" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="true" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[80,900][1000,1500]">
+      
+      <!-- Dialog Header / Title -->
+      <node index="0" text="Emin misiniz?" resource-id="com.sample.app:id/alertTitle" class="android.widget.TextView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[120,940][960,1020]" />
+      
+      <!-- Dialog Message -->
+      <node index="1" text="Başvurudan çıkmak istediğinize emin misiniz? Bilgileriniz kaydedilmeyecektir." resource-id="com.sample.app:id/message" class="android.widget.TextView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[120,1040][960,1220]" />
+      
+      <!-- Button Bar -->
+      <node index="2" text="" resource-id="com.sample.app:id/buttonPanel" class="android.widget.LinearLayout" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[120,1280][960,1460]">
+        <!-- Cancel Button "Vazgeç" -->
+        <node index="0" text="Vazgeç" resource-id="com.sample.app:id/button2" class="android.widget.Button" package="com.sample.app" content-desc="Vazgeç" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[160,1320][500,1420]" />
+        <!-- Confirm Button "Cıkış" -->
+        <node index="1" text="Cıkış" resource-id="com.sample.app:id/button1" class="android.widget.Button" package="com.sample.app" content-desc="Çıkış" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[580,1320][920,1420]" />
+      </node>
+    </node>
+  </node>
+</hierarchy>

@@ -1,0 +1,31 @@
+[package]
+name = "ai-mobile-test-studio"
+version = "0.1.0"
+description = "AI Mobile Test Studio Desktop Engine"
+authors = ["AI Mobile Test Studio"]
+edition = "2021"
+
+[lib]
+name = "ai_mobile_test_studio_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+tokio = { version = "1", features = ["full"] }
+base64 = "0.22"
+chrono = "0.4"
+regex = "1.10"
+uuid = { version = "1.10", features = ["v4"] }
+dirs = "5.0"
+tokio-tungstenite = "0.30.0"
+futures-util = { version = "0.3.34", features = ["sink", "std", "async-await"] }
+roxmltree = "0.21.1"
+calamine = "0.40"
+reqwest = { version = "0.13", features = ["json"] }
+
+

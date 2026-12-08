@@ -1,0 +1,32 @@
+[
+  {
+    "id": "GENERIC_SETTINGS#1",
+    "title": "Ayarlar - Telefon Hakkında",
+    "stepText": "Ayarlar'ı aç. Telefon hakkında seçeneğini bul ve tıkla. Seçenek ekranda görünmüyorsa aşağı kaydırarak ara.",
+    "expectedText": "Telefon hakkında ekranının açıldığı doğrulanır."
+  },
+  {
+    "id": "GENERIC_CLOCK#1",
+    "title": "Saat / Alarm - Yeni Alarm İptali",
+    "stepText": "Alarm sekmesinde + butonuna bas. Açılan ekranda İptal'e bas.",
+    "expectedText": "Alarm sekmesine dönüldüğü doğrulanır."
+  },
+  {
+    "id": "GENERIC_ECOMMERCE#1",
+    "title": "E-Ticaret - Sepet Temizleme",
+    "stepText": "Sepetim ekranında çöp kutusu butonuna basılır.",
+    "expectedText": "Emin misiniz? onay diyaloğu açılır."
+  },
+  {
+    "id": "GENERIC_MESSAGING#1",
+    "title": "Mesajlaşma - Arama Yapma",
+    "stepText": "Arama ikonuna bas, 'Ahmet Yılmaz' yaz.",
+    "expectedText": "Arama sonuçlarında Ahmet Yılmaz görünür."
+  },
+  {
+    "id": "GENERIC_CAMERA#1",
+    "title": "Galeri / Navigasyon - Geri Dönüş",
+    "stepText": "Fotoğraf albümü ekranında geri okuna bas.",
+    "expectedText": "Ana ekranın açıldığı doğrulanır."
+  }
+]

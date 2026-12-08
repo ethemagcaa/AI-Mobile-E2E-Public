@@ -1,0 +1,27 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<hierarchy rotation="0">
+  <node index="0" text="" resource-id="" class="android.widget.FrameLayout" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[0,0][1080,2400]">
+    <node index="0" text="Ana Sayfa" resource-id="com.sample.app:id/tv_title" class="android.widget.TextView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[40,80][400,160]" />
+    
+    <!-- Header for Misafir İşlemler -->
+    <node index="1" text="MİSAFİR İŞLEMLER" resource-id="com.sample.app:id/section_header" class="android.widget.TextView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[40,1750][500,1810]" />
+    
+    <!-- Horizontal RecyclerView Container -->
+    <node index="2" text="" resource-id="com.sample.app:id/rv_guest_actions" class="androidx.recyclerview.widget.RecyclerView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="true" focused="false" scrollable="true" long-clickable="false" password="false" selected="false" bounds="[0,1819][1080,2114]">
+      <!-- Card 1: Fatura Ödeme -->
+      <node index="0" text="" resource-id="com.sample.app:id/card_bill" class="android.widget.FrameLayout" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[40,1830][340,2100]">
+        <node index="0" text="Fatura Ödeme" resource-id="com.sample.app:id/tv_label" class="android.widget.TextView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[60,1950][320,2050]" />
+      </node>
+      
+      <!-- Card 2: Paket Yükle -->
+      <node index="1" text="" resource-id="com.sample.app:id/card_package" class="android.widget.FrameLayout" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[360,1830][660,2100]">
+        <node index="0" text="Paket Yükle" resource-id="com.sample.app:id/tv_label" class="android.widget.TextView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[380,1950][640,2050]" />
+      </node>
+      
+      <!-- Card 3: Ekspres Sipariş -->
+      <node index="2" text="" resource-id="com.sample.app:id/card_express_order" class="android.widget.FrameLayout" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="true" enabled="true" focusable="true" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[680,1830][980,2100]">
+        <node index="0" text="Ekspres Sipariş" resource-id="com.sample.app:id/tv_label" class="android.widget.TextView" package="com.sample.app" content-desc="" checkable="false" checked="false" clickable="false" enabled="true" focusable="false" focused="false" scrollable="false" long-clickable="false" password="false" selected="false" bounds="[700,1950][960,2050]" />
+      </node>
+    </node>
+  </node>
+</hierarchy>
